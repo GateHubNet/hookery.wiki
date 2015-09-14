@@ -2,46 +2,47 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Module: Errors](#module-errors)
+- [Class: NotImplemented](#class-notimplemented)
   - [
-Errors
-](#errors)
-    - [Classes](#classes)
+.Errors~
+NotImplemented
+](#errors~
+notimplemented)
+      - [new NotImplemented()](#new-notimplemented)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Module: Errors</h1>
+<h1 class="page-title">Class: NotImplemented</h1>
 <section>
 <header>
 <h2>
-Errors
+<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
+NotImplemented
 </h2>
 </header>
 <article>
 <div class="container-overview">
-<div class="description"><p>Errors.js</p></div>
+<dt>
+<h4 class="name" id="NotImplemented"><span class="type-signature"></span>new NotImplemented<span class="signature">()</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Error thrown for not functions not being implemented</p>
+</div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/errors.js">errors.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L1">lineno 1</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>
+</dd>
 </div>
-<h3 class="subsection-title">Classes</h3>
-<dl>
-<dt><a href="module-Errors-ConnectionError.html">ConnectionError</a></dt>
-<dd></dd>
-<dt><a href="module-Errors-MessageError.html">MessageError</a></dt>
-<dd></dd>
-<dt><a href="module-Errors-NotImplemented.html">NotImplemented</a></dt>
-<dd></dd>
-</dl>
 </article>
 </section>
 </div>

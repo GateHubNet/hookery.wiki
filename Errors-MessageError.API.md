@@ -4,7 +4,7 @@
 
 - [Class: MessageError](#class-messageerror)
   - [
-Errors~
+.Errors~
 MessageError
 ](#errors~
 messageerror)
@@ -18,7 +18,7 @@ messageerror)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-Errors.html">Errors</a>~</span>
+<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
 MessageError
 </h2>
 </header>
