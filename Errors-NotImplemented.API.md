@@ -4,9 +4,9 @@
 
 - [Class: NotImplemented](#class-notimplemented)
   - [
-Hookery.Errors~
+.Errors~
 NotImplemented
-](#hookeryerrors~
+](#errors~
 notimplemented)
       - [new NotImplemented()](#new-notimplemented)
 
@@ -18,7 +18,7 @@ notimplemented)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Hookery.html">Hookery</a><a href="Errors.html">.Errors</a>~</span>
+<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
 NotImplemented
 </h2>
 </header>
