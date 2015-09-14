@@ -22,7 +22,7 @@ Sink
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/sink.js">sink.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L13">lineno 13</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L19">lineno 19</a>
 </li>
 </ul></dd>
 </dl>
@@ -62,7 +62,7 @@ Sink
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/sink.js">sink.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L24">lineno 24</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L30">lineno 30</a>
 </li>
 </ul></dd>
 </dl>
@@ -111,7 +111,7 @@ Type
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/sink.js">sink.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L33">lineno 33</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L39">lineno 39</a>
 </li>
 </ul></dd>
 </dl>
@@ -129,7 +129,7 @@ Type
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/sink.js">sink.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L49">lineno 49</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L55">lineno 55</a>
 </li>
 </ul></dd>
 </dl>
@@ -166,7 +166,7 @@ Type
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/sink.js">sink.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L42">lineno 42</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/sink.js#L48">lineno 48</a>
 </li>
 </ul></dd>
 </dl>

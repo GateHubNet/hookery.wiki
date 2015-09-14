@@ -22,7 +22,7 @@ Source
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/source.js">source.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L12">lineno 12</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L18">lineno 18</a>
 </li>
 </ul></dd>
 </dl>
@@ -43,7 +43,7 @@ Source
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/source.js">source.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L34">lineno 34</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L40">lineno 40</a>
 </li>
 </ul></dd>
 </dl>
@@ -61,7 +61,7 @@ Source
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/source.js">source.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L18">lineno 18</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L24">lineno 24</a>
 </li>
 </ul></dd>
 </dl>

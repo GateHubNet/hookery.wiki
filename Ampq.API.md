@@ -4,7 +4,6 @@
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Amqp.html">.Amqp</a>~</span>
 Ampq
 </h2>
 </header>
@@ -43,7 +42,7 @@ Ampq
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L226">lineno 226</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L227">lineno 227</a>
 </li>
 </ul></dd>
 </dl>
@@ -52,7 +51,7 @@ Ampq
 <h3 class="subsection-title">Methods</h3>
 <dl>
 <dt>
-<h4 class="name" id="exchange"><span class="type-signature"></span>exchange<span class="signature">(name, <span class="optional">options</span>)</span><span class="type-signature"> &rarr; {AmpqSink}</span></h4>
+<h4 class="name" id="exchange"><span class="type-signature"></span>exchange<span class="signature">(name, <span class="optional">options</span>)</span><span class="type-signature"> &rarr; {<a href="AmpqSink.html">AmpqSink</a>}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -97,7 +96,7 @@ Ampq
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L252">lineno 252</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L253">lineno 253</a>
 </li>
 </ul></dd>
 </dl>
@@ -110,12 +109,12 @@ Ampq
 Type
 </dt>
 <dd>
-<span class="param-type">AmpqSink</span>
+<span class="param-type"><a href="AmpqSink.html">AmpqSink</a></span>
 </dd>
 </dl>
 </dd>
 <dt>
-<h4 class="name" id="queue"><span class="type-signature"></span>queue<span class="signature">(name, <span class="optional">options</span>)</span><span class="type-signature"> &rarr; {AmpqSource}</span></h4>
+<h4 class="name" id="queue"><span class="type-signature"></span>queue<span class="signature">(name, <span class="optional">options</span>)</span><span class="type-signature"> &rarr; {<a href="AmpqSource.html">AmpqSource</a>}</span></h4>
 </dt>
 <dd>
 <div class="description">
@@ -160,7 +159,7 @@ Type
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L263">lineno 263</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L264">lineno 264</a>
 </li>
 </ul></dd>
 </dl>
@@ -173,7 +172,7 @@ Type
 Type
 </dt>
 <dd>
-<span class="param-type">AmpqSource</span>
+<span class="param-type"><a href="AmpqSource.html">AmpqSource</a></span>
 </dd>
 </dl>
 </dd>

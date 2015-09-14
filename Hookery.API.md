@@ -4,7 +4,6 @@
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="module-Hookery.html">Hookery</a>~</span>
 Hookery
 </h2>
 </header>
@@ -24,7 +23,7 @@ Hookery
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js">hookery.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L28">lineno 28</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L29">lineno 29</a>
 </li>
 </ul></dd>
 </dl>
@@ -65,7 +64,7 @@ Hookery
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js">hookery.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L57">lineno 57</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L58">lineno 58</a>
 </li>
 </ul></dd>
 </dl>
@@ -119,7 +118,7 @@ error events.</p>
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js">hookery.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L116">lineno 116</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L117">lineno 117</a>
 </li>
 </ul></dd>
 </dl>
@@ -157,7 +156,7 @@ error events.</p>
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js">hookery.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L82">lineno 82</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/hookery.js#L83">lineno 83</a>
 </li>
 </ul></dd>
 </dl>
