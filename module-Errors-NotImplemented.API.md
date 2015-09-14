@@ -2,31 +2,34 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Class: ConnectionError](#class-connectionerror)
+- [Class: NotImplemented](#class-notimplemented)
   - [
-ConnectionError
-](#connectionerror)
-      - [new ConnectionError()](#new-connectionerror)
+Errors~
+NotImplemented
+](#errors~
+notimplemented)
+      - [new NotImplemented()](#new-notimplemented)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Class: ConnectionError</h1>
+<h1 class="page-title">Class: NotImplemented</h1>
 <section>
 <header>
 <h2>
-ConnectionError
+<span class="ancestors"><a href="module-Errors.html">Errors</a>~</span>
+NotImplemented
 </h2>
 </header>
 <article>
 <div class="container-overview">
 <dt>
-<h4 class="name" id="ConnectionError"><span class="type-signature"></span>new ConnectionError<span class="signature">()</span><span class="type-signature"></span></h4>
+<h4 class="name" id="NotImplemented"><span class="type-signature"></span>new NotImplemented<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>Error thrown if there's an error in amqp connection</p>
+<p>Error thrown for not functions not being implemented</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -34,7 +37,7 @@ ConnectionError
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/errors.js">errors.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L40">lineno 40</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>
