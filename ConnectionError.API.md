@@ -4,10 +4,8 @@
 
 - [Class: ConnectionError](#class-connectionerror)
   - [
-.Errors~
 ConnectionError
-](#errors~
-connectionerror)
+](#connectionerror)
       - [new ConnectionError()](#new-connectionerror)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -18,7 +16,6 @@ connectionerror)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
 ConnectionError
 </h2>
 </header>
@@ -37,7 +34,7 @@ ConnectionError
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/errors.js">errors.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L41">lineno 41</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L40">lineno 40</a>
 </li>
 </ul></dd>
 </dl>
