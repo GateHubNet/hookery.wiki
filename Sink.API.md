@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: Sink](#class-sink)
+  - [
+Sink
+](#sink)
+      - [new Sink()](#new-sink)
+    - [Methods](#methods)
+      - [key(key) → {Object}](#keykey-→-object)
+      - [match(Message)](#matchmessage)
+      - [onError()](#onerror)
+      - [publish(Message) → {Promise}](#publishmessage-→-promise)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: Sink</h1>

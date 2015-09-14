@@ -1,3 +1,25 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Class: AmpqSink](#class-ampqsink)
+  - [
+.Amqp~
+AmpqSink
+](#amqp~
+ampqsink)
+      - [new AmpqSink(amqp, name, options)](#new-ampqsinkamqp-name-options)
+    - [Extends](#extends)
+    - [Methods](#methods)
+      - [ack()](#ack)
+      - [durable()](#durable)
+      - [isNew() → {boolean}](#isnew-→-boolean)
+      - [isPublished() → {boolean}](#ispublished-→-boolean)
+      - [persistent()](#persistent)
+      - [reject(requeue)](#rejectrequeue)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
 <h1 class="page-title">Class: AmpqSink</h1>
