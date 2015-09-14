@@ -4,8 +4,10 @@
 
 - [Module: Amqp](#module-amqp)
   - [
+Hookery.
 Amqp
-](#amqp)
+](#hookery
+amqp)
     - [Classes](#classes)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -16,6 +18,7 @@ Amqp
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="Hookery.html">Hookery</a>.</span>
 Amqp
 </h2>
 </header>

@@ -4,9 +4,9 @@
 
 - [Class: MessageError](#class-messageerror)
   - [
-.Errors~
+Hookery.Errors~
 MessageError
-](#errors~
+](#hookeryerrors~
 messageerror)
       - [new MessageError()](#new-messageerror)
 
@@ -18,7 +18,7 @@ messageerror)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
+<span class="ancestors"><a href="Hookery.html">Hookery</a><a href="Errors.html">.Errors</a>~</span>
 MessageError
 </h2>
 </header>

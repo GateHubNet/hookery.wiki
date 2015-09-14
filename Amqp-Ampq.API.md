@@ -4,9 +4,9 @@
 
 - [Class: Ampq](#class-ampq)
   - [
-.Amqp~
+Hookery.Amqp~
 Ampq
-](#amqp~
+](#hookeryamqp~
 ampq)
       - [new Ampq(config)](#new-ampqconfig)
     - [Methods](#methods)
@@ -21,7 +21,7 @@ ampq)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Amqp.html">.Amqp</a>~</span>
+<span class="ancestors"><a href="Hookery.html">Hookery</a><a href="Amqp.html">.Amqp</a>~</span>
 Ampq
 </h2>
 </header>

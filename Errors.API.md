@@ -4,8 +4,10 @@
 
 - [Module: Errors](#module-errors)
   - [
+Hookery.
 Errors
-](#errors)
+](#hookery
+errors)
     - [Classes](#classes)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -16,6 +18,7 @@ Errors
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="Hookery.html">Hookery</a>.</span>
 Errors
 </h2>
 </header>

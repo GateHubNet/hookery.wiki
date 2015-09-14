@@ -11,10 +11,9 @@
 - [[Errors-MessageError|Errors-MessageError.API]]
 - [[Errors-NotImplemented|Errors-NotImplemented.API]]
 - [[Errors|Errors.API]]
+- [[Hookery|Hookery.API]]
 - [[Message|Message.API]]
 - [[Sink|Sink.API]]
 - [[Source|Source.API]]
-- [[module-Hookery-Hookery|module-Hookery-Hookery.API]]
-- [[module-Hookery|module-Hookery.API]]
 
 <!-- END wicked generated API -- please keep comment here to allow auto update -->

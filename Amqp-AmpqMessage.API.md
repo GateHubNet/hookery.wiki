@@ -4,9 +4,9 @@
 
 - [Class: AmpqMessage](#class-ampqmessage)
   - [
-.Amqp~
+Hookery.Amqp~
 AmpqMessage
-](#amqp~
+](#hookeryamqp~
 ampqmessage)
       - [new AmpqMessage()](#new-ampqmessage)
     - [Extends](#extends)
@@ -24,7 +24,7 @@ ampqmessage)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Amqp.html">.Amqp</a>~</span>
+<span class="ancestors"><a href="Hookery.html">Hookery</a><a href="Amqp.html">.Amqp</a>~</span>
 AmpqMessage
 </h2>
 </header>

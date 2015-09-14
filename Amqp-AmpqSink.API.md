@@ -4,9 +4,9 @@
 
 - [Class: AmpqSink](#class-ampqsink)
   - [
-.Amqp~
+Hookery.Amqp~
 AmpqSink
-](#amqp~
+](#hookeryamqp~
 ampqsink)
       - [new AmpqSink(amqp, name, options)](#new-ampqsinkamqp-name-options)
     - [Extends](#extends)
@@ -26,7 +26,7 @@ ampqsink)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Amqp.html">.Amqp</a>~</span>
+<span class="ancestors"><a href="Hookery.html">Hookery</a><a href="Amqp.html">.Amqp</a>~</span>
 AmpqSink
 </h2>
 </header>

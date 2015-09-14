@@ -4,9 +4,9 @@
 
 - [Class: ConnectionError](#class-connectionerror)
   - [
-.Errors~
+Hookery.Errors~
 ConnectionError
-](#errors~
+](#hookeryerrors~
 connectionerror)
       - [new ConnectionError()](#new-connectionerror)
 
@@ -18,7 +18,7 @@ connectionerror)
 <section>
 <header>
 <h2>
-<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
+<span class="ancestors"><a href="Hookery.html">Hookery</a><a href="Errors.html">.Errors</a>~</span>
 ConnectionError
 </h2>
 </header>
