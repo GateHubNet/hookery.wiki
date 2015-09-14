@@ -4,6 +4,7 @@
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="Amqp.html">.Amqp</a>~</span>
 AmpqSource
 </h2>
 </header>
@@ -30,7 +31,7 @@ AmpqSource
 <tr>
 <td class="name"><code>amqp</code></td>
 <td class="type">
-<span class="param-type"><a href="Ampq.html">Ampq</a></span>
+<span class="param-type">Ampq</span>
 </td>
 <td class="attributes">
 </td>
@@ -63,7 +64,7 @@ AmpqSource
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L130">lineno 130</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L129">lineno 129</a>
 </li>
 </ul></dd>
 </dl>
@@ -88,7 +89,7 @@ AmpqSource
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L208">lineno 208</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L207">lineno 207</a>
 </li>
 </ul></dd>
 </dl>
@@ -106,7 +107,7 @@ AmpqSource
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L200">lineno 200</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L199">lineno 199</a>
 </li>
 </ul></dd>
 </dl>
@@ -128,7 +129,7 @@ AmpqSource
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/source.js">source.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L40">lineno 40</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L34">lineno 34</a>
 </li>
 </ul></dd>
 </dl>
@@ -173,7 +174,7 @@ AmpqSource
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L217">lineno 217</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L216">lineno 216</a>
 </li>
 </ul></dd>
 </dl>
@@ -195,7 +196,7 @@ AmpqSource
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/source.js">source.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L24">lineno 24</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/source.js#L18">lineno 18</a>
 </li>
 </ul></dd>
 </dl>

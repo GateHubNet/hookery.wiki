@@ -2,18 +2,19 @@
 
 #### API
 
-- [[Ampq|Ampq.API]]
-- [[AmpqMessage|AmpqMessage.API]]
-- [[AmpqSink|AmpqSink.API]]
-- [[AmpqSource|AmpqSource.API]]
-- [[ConnectionError|ConnectionError.API]]
-- [[Hookery|Hookery.API]]
+- [[Amqp-Ampq|Amqp-Ampq.API]]
+- [[Amqp-AmpqMessage|Amqp-AmpqMessage.API]]
+- [[Amqp-AmpqSink|Amqp-AmpqSink.API]]
+- [[Amqp-AmpqSource|Amqp-AmpqSource.API]]
+- [[Amqp|Amqp.API]]
+- [[Errors-MessageError|Errors-MessageError.API]]
+- [[Errors-ConnectionError|Errors-ConnectionError.API]]
+- [[Errors-NotImplemented|Errors-NotImplemented.API]]
+- [[Errors|Errors.API]]
 - [[Message|Message.API]]
-- [[MessageError|MessageError.API]]
-- [[NotImplemented|NotImplemented.API]]
-- [[Private|Private.API]]
-- [[Public|Public.API]]
 - [[Sink|Sink.API]]
 - [[Source|Source.API]]
+- [[module-Hookery-Hookery|module-Hookery-Hookery.API]]
+- [[module-Hookery|module-Hookery.API]]
 
 <!-- END wicked generated API -- please keep comment here to allow auto update -->

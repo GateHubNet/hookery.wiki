@@ -1,33 +1,35 @@
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Class: ConnectionError</h1>
+<h1 class="page-title">Module: Errors</h1>
 <section>
 <header>
 <h2>
-ConnectionError
+Errors
 </h2>
 </header>
 <article>
 <div class="container-overview">
-<dt>
-<h4 class="name" id="ConnectionError"><span class="type-signature"></span>new ConnectionError<span class="signature">()</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Error thrown if there's an error in amqp connection</p>
-</div>
+<div class="description"><p>Errors.js</p></div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/errors.js">errors.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L42">lineno 42</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L1">lineno 1</a>
 </li>
 </ul></dd>
 </dl>
-</dd>
 </div>
+<h3 class="subsection-title">Classes</h3>
+<dl>
+<dt><a href="Errors-ConnectionError.html">ConnectionError</a></dt>
+<dd></dd>
+<dt><a href="Errors-MessageError.html">MessageError</a></dt>
+<dd></dd>
+<dt><a href="Errors-NotImplemented.html">NotImplemented</a></dt>
+<dd></dd>
+</dl>
 </article>
 </section>
 </div>

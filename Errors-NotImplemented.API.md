@@ -1,20 +1,21 @@
 <!-- GENERATED WITH WICKED. Don't edit this file directly, instead run wicked again to regenerate API docs -->
 <div class="jsdoc-githubify">
-<h1 class="page-title">Class: MessageError</h1>
+<h1 class="page-title">Class: NotImplemented</h1>
 <section>
 <header>
 <h2>
-MessageError
+<span class="ancestors"><a href="Errors.html">.Errors</a>~</span>
+NotImplemented
 </h2>
 </header>
 <article>
 <div class="container-overview">
 <dt>
-<h4 class="name" id="MessageError"><span class="type-signature"></span>new MessageError<span class="signature">()</span><span class="type-signature"></span></h4>
+<h4 class="name" id="NotImplemented"><span class="type-signature"></span>new NotImplemented<span class="signature">()</span><span class="type-signature"></span></h4>
 </dt>
 <dd>
 <div class="description">
-<p>Error thrown if there was error related to sending a message</p>
+<p>Error thrown for not functions not being implemented</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -22,7 +23,7 @@ MessageError
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/errors.js">errors.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L53">lineno 53</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/errors.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>

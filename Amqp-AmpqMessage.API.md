@@ -4,6 +4,7 @@
 <section>
 <header>
 <h2>
+<span class="ancestors"><a href="Amqp.html">.Amqp</a>~</span>
 AmpqMessage
 </h2>
 </header>
@@ -22,7 +23,7 @@ AmpqMessage
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js">backends/ampq.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L26">lineno 26</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/backends/ampq.js#L25">lineno 25</a>
 </li>
 </ul></dd>
 </dl>
@@ -51,7 +52,7 @@ AmpqMessage
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/message.js">message.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L48">lineno 48</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L42">lineno 42</a>
 </li>
 </ul></dd>
 </dl>
@@ -73,7 +74,7 @@ AmpqMessage
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/message.js">message.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L33">lineno 33</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L27">lineno 27</a>
 </li>
 </ul></dd>
 </dl>
@@ -107,7 +108,7 @@ Type
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/message.js">message.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L41">lineno 41</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L35">lineno 35</a>
 </li>
 </ul></dd>
 </dl>
@@ -161,7 +162,7 @@ true</p>
 <li>
 <a href="https://github.com/GateHubNet/hookery/blob/master/message.js">message.js</a>
 <span>, </span>
-<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L57">lineno 57</a>
+<a href="https://github.com/GateHubNet/hookery/blob/master/message.js#L51">lineno 51</a>
 </li>
 </ul></dd>
 </dl>
